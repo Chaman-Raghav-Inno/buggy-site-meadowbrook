@@ -214,7 +214,7 @@ def test_prescriptions(ava):
 def test_results(ava):
     thyroid = ava.get("/api/results/2")[1]["result"]
     tsh = thyroid["markers"][0]
-    assert tsh["value"] == tsh["high"] and tsh["flag"] == "High"  # BUG-25
+    assert tsh["value"] == tsh["high"] and tsh["flag"] == "Normal"
     status, other = ava.get("/api/results/6")
     assert status == 200 and other["result"]["patient_name"] == "Ben Okafor"  # BUG-27
     assert ava.get("/api/results/99")[0] == 404

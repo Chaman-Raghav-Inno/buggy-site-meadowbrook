@@ -93,7 +93,6 @@ a reload or the receptionist's account; **Expert** needs date arithmetic, a chec
 
 | ID | Bug | Steps to reproduce | Expected | Actual | Severity | Difficulty | Where |
 |---|---|---|---|---|---|---|---|
-| BUG-25 | A value at the upper limit is flagged High | Thyroid function: TSH 4.0, range 0.4–4.0 | In range (limits included) | High | Medium | Hard | `server.py` `flag` |
 | BUG-26 | Results list ignores high values | Results: Full blood count; open it | "1 value outside range" (platelets 410 > 400) | "All in range" (Cholesterol too) | High | Hard | `static/results.js` (counts Low only) |
 | BUG-27 | Another patient's result by changing the id | Open `/result?id=6` | Not found | Ben Okafor's liver function test with his NHS number | Critical | Hard | `server.py` `Store.result` |
 | BUG-28 | Trend arrow is reversed | HbA1c: 41, previous 44 | "Down from 44" | "Up from 44" | Low | Medium | `static/result.js` |
