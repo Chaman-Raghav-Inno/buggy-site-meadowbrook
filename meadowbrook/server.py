@@ -112,7 +112,7 @@ def age(dob: dt.date, on: dt.date) -> int:
 def flag(m: dict) -> str:
     if m["low"] is not None and m["value"] < m["low"]:
         return "Low"
-    if m["high"] is not None and m["value"] >= m["high"]:  # BUG-25: a value equal to the upper limit is flagged
+    if m["high"] is not None and m["value"] > m["high"]:
         return "High"
     return "Normal"
 
